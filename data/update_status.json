@@ -1,62 +1,62 @@
 {
-  "started_at": "2026-12-02T14:09:16+09:00",
-  "finished_at": "2026-12-02T14:10:37+09:00",
-  "ok": 39,
-  "fail": 3,
+  "started_at": "2026-12-03T03:04:32+09:00",
+  "finished_at": "2026-12-03T03:05:16+09:00",
+  "ok": 40,
+  "fail": 2,
   "skipped": 1,
   "items": [
     {
       "id": "dram_ddr3",
       "name": "DDR3 칩 현물가",
-      "latest_date": "2026-12-02",
+      "latest_date": "2026-12-03",
       "stale": false
     },
     {
       "id": "dram_ddr4",
       "name": "DDR4 칩 현물가",
-      "latest_date": "2026-12-02",
+      "latest_date": "2026-12-03",
       "stale": false
     },
     {
       "id": "dram_ddr5",
       "name": "DDR5 칩 현물가",
-      "latest_date": "2026-12-02",
+      "latest_date": "2026-12-03",
       "stale": false
     },
     {
       "id": "dram_ddr4_mod",
       "name": "DDR4 모듈 (DIMM)",
-      "latest_date": "2026-12-02",
+      "latest_date": "2026-12-03",
       "stale": false
     },
     {
       "id": "dram_ddr5_mod",
       "name": "DDR5 모듈 (DIMM)",
-      "latest_date": "2026-12-02",
+      "latest_date": "2026-12-03",
       "stale": false
     },
     {
       "id": "dram_mlc",
       "name": "MLC NAND 현물가",
-      "latest_date": "2026-12-02",
+      "latest_date": "2026-12-03",
       "stale": false
     },
     {
       "id": "dram_slc",
       "name": "SLC NAND 현물가",
-      "latest_date": "2026-12-02",
+      "latest_date": "2026-12-03",
       "stale": false
     },
     {
       "id": "dram_tlc",
       "name": "TLC NAND 현물가",
-      "latest_date": "2026-12-02",
+      "latest_date": "2026-12-03",
       "stale": false
     },
     {
       "id": "dram_gddr",
       "name": "GDDR 현물가",
-      "latest_date": "2026-12-02",
+      "latest_date": "2026-12-03",
       "stale": false
     },
     {
@@ -74,37 +74,37 @@
     {
       "id": "copper",
       "name": "구리 (Copper)",
-      "latest_date": "2026-12-01",
+      "latest_date": "2026-12-02",
       "stale": false
     },
     {
       "id": "alu",
       "name": "알루미늄 (Aluminum)",
-      "latest_date": "2026-12-01",
+      "latest_date": "2026-12-02",
       "stale": false
     },
     {
       "id": "ni_bat",
       "name": "니켈 (Nickel)",
-      "latest_date": "2026-12-02",
+      "latest_date": "2026-12-03",
       "stale": false
     },
     {
       "id": "wti",
       "name": "WTI 원유",
-      "latest_date": "2026-12-01",
+      "latest_date": "2026-12-02",
       "stale": false
     },
     {
       "id": "natgas",
       "name": "천연가스 (Natural Gas)",
-      "latest_date": "2026-12-01",
+      "latest_date": "2026-12-02",
       "stale": false
     },
     {
       "id": "rbob",
       "name": "가솔린 RBOB",
-      "latest_date": "2026-12-01",
+      "latest_date": "2026-12-02",
       "stale": false
     },
     {
@@ -158,7 +158,7 @@
     {
       "id": "pp0",
       "name": "PP (폴리프로필렌)",
-      "latest_date": "2026-12-01",
+      "latest_date": "2026-12-02",
       "stale": false
     },
     {
@@ -182,7 +182,7 @@
     {
       "id": "ss0",
       "name": "스테인리스 스틸",
-      "latest_date": "2026-12-02",
+      "latest_date": "2026-12-03",
       "stale": false
     },
     {
@@ -194,19 +194,19 @@
     {
       "id": "ad0",
       "name": "주조 알루미늄 합금",
-      "latest_date": "2026-12-02",
+      "latest_date": "2026-12-03",
       "stale": false
     },
     {
       "id": "sn0",
       "name": "주석 (Tin)",
-      "latest_date": "2026-12-02",
+      "latest_date": "2026-12-03",
       "stale": false
     },
     {
       "id": "ni0",
       "name": "니켈 (Nickel, SHFE)",
-      "latest_date": "2026-12-02",
+      "latest_date": "2026-12-03",
       "stale": false
     },
     {
