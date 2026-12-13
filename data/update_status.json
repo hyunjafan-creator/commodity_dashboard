@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-12-14T04:45:28+09:00",
-  "finished_at": "2026-12-14T04:46:24+09:00",
+  "started_at": "2026-12-14T08:17:52+09:00",
+  "finished_at": "2026-12-14T08:18:45+09:00",
   "ok": 40,
   "fail": 2,
   "skipped": 1,
@@ -74,7 +74,7 @@
     {
       "id": "copper",
       "name": "구리 (Copper)",
-      "latest_date": "2026-12-11",
+      "latest_date": "2026-12-13",
       "stale": false
     },
     {
@@ -92,19 +92,19 @@
     {
       "id": "wti",
       "name": "WTI 원유",
-      "latest_date": "2026-12-11",
+      "latest_date": "2026-12-13",
       "stale": false
     },
     {
       "id": "natgas",
       "name": "천연가스 (Natural Gas)",
-      "latest_date": "2026-12-11",
+      "latest_date": "2026-12-13",
       "stale": false
     },
     {
       "id": "rbob",
       "name": "가솔린 RBOB",
-      "latest_date": "2026-12-11",
+      "latest_date": "2026-12-13",
       "stale": false
     },
     {
