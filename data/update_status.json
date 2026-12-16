@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-12-16T01:36:14+09:00",
-  "finished_at": "2026-12-16T01:37:09+09:00",
+  "started_at": "2026-12-16T09:56:43+09:00",
+  "finished_at": "2026-12-16T09:57:33+09:00",
   "ok": 40,
   "fail": 2,
   "skipped": 1,
@@ -74,7 +74,7 @@
     {
       "id": "copper",
       "name": "구리 (Copper)",
-      "latest_date": "2026-12-15",
+      "latest_date": "2026-12-16",
       "stale": false
     },
     {
@@ -92,19 +92,19 @@
     {
       "id": "wti",
       "name": "WTI 원유",
-      "latest_date": "2026-12-15",
+      "latest_date": "2026-12-16",
       "stale": false
     },
     {
       "id": "natgas",
       "name": "천연가스 (Natural Gas)",
-      "latest_date": "2026-12-15",
+      "latest_date": "2026-12-16",
       "stale": false
     },
     {
       "id": "rbob",
       "name": "가솔린 RBOB",
-      "latest_date": "2026-12-15",
+      "latest_date": "2026-12-16",
       "stale": false
     },
     {
@@ -140,13 +140,13 @@
     {
       "id": "sh0",
       "name": "가성소다 (Caustic Soda)",
-      "latest_date": "2026-12-15",
+      "latest_date": "2026-12-16",
       "stale": false
     },
     {
       "id": "px0",
       "name": "파라자일렌 PX",
-      "latest_date": "2026-12-15",
+      "latest_date": "2026-12-16",
       "stale": false
     },
     {
