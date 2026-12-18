@@ -1,8 +1,8 @@
 {
-  "started_at": "2026-12-18T11:01:05+09:00",
-  "finished_at": "2026-12-18T11:03:14+09:00",
-  "ok": 37,
-  "fail": 5,
+  "started_at": "2026-12-18T19:58:10+09:00",
+  "finished_at": "2026-12-18T19:58:58+09:00",
+  "ok": 40,
+  "fail": 2,
   "skipped": 1,
   "items": [
     {
@@ -158,13 +158,13 @@
     {
       "id": "pp0",
       "name": "PP (폴리프로필렌)",
-      "latest_date": "2026-12-17",
+      "latest_date": "2026-12-18",
       "stale": false
     },
     {
       "id": "br0",
       "name": "부타디엔 고무 (BR)",
-      "latest_date": "2026-12-17",
+      "latest_date": "2026-12-18",
       "stale": false
     },
     {
@@ -182,7 +182,7 @@
     {
       "id": "ss0",
       "name": "스테인리스 스틸",
-      "latest_date": "2026-12-17",
+      "latest_date": "2026-12-18",
       "stale": false
     },
     {
