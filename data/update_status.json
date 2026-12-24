@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-12-24T21:11:03+09:00",
-  "finished_at": "2026-12-24T21:12:09+09:00",
+  "started_at": "2026-12-25T00:12:27+09:00",
+  "finished_at": "2026-12-25T00:13:33+09:00",
   "ok": 39,
   "fail": 3,
   "skipped": 1,
@@ -8,55 +8,55 @@
     {
       "id": "dram_ddr3",
       "name": "DDR3 칩 현물가",
-      "latest_date": "2026-12-24",
+      "latest_date": "2026-12-25",
       "stale": false
     },
     {
       "id": "dram_ddr4",
       "name": "DDR4 칩 현물가",
-      "latest_date": "2026-12-24",
+      "latest_date": "2026-12-25",
       "stale": false
     },
     {
       "id": "dram_ddr5",
       "name": "DDR5 칩 현물가",
-      "latest_date": "2026-12-24",
+      "latest_date": "2026-12-25",
       "stale": false
     },
     {
       "id": "dram_ddr4_mod",
       "name": "DDR4 모듈 (DIMM)",
-      "latest_date": "2026-12-24",
+      "latest_date": "2026-12-25",
       "stale": false
     },
     {
       "id": "dram_ddr5_mod",
       "name": "DDR5 모듈 (DIMM)",
-      "latest_date": "2026-12-24",
+      "latest_date": "2026-12-25",
       "stale": false
     },
     {
       "id": "dram_mlc",
       "name": "MLC NAND 현물가",
-      "latest_date": "2026-12-24",
+      "latest_date": "2026-12-25",
       "stale": false
     },
     {
       "id": "dram_slc",
       "name": "SLC NAND 현물가",
-      "latest_date": "2026-12-24",
+      "latest_date": "2026-12-25",
       "stale": false
     },
     {
       "id": "dram_tlc",
       "name": "TLC NAND 현물가",
-      "latest_date": "2026-12-24",
+      "latest_date": "2026-12-25",
       "stale": false
     },
     {
       "id": "dram_gddr",
       "name": "GDDR 현물가",
-      "latest_date": "2026-12-24",
+      "latest_date": "2026-12-25",
       "stale": false
     },
     {
@@ -111,7 +111,7 @@
       "id": "eia_gas",
       "name": "미국 소매 휘발유 (전등급, 주간)",
       "latest_date": "2026-12-14",
-      "stale": false
+      "stale": true
     },
     {
       "id": "gasoil",
