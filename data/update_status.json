@@ -1,8 +1,8 @@
 {
-  "started_at": "2026-12-30T12:22:51+09:00",
-  "finished_at": "2026-12-30T12:24:44+09:00",
-  "ok": 37,
-  "fail": 5,
+  "started_at": "2026-12-30T21:36:18+09:00",
+  "finished_at": "2026-12-30T21:38:42+09:00",
+  "ok": 36,
+  "fail": 6,
   "skipped": 1,
   "items": [
     {
@@ -170,7 +170,7 @@
     {
       "id": "i0",
       "name": "철광석 (Iron Ore)",
-      "latest_date": "2026-12-29",
+      "latest_date": "2026-12-30",
       "stale": false
     },
     {
